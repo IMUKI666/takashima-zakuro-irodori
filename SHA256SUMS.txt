@@ -1,0 +1,1 @@
+0c4640fa09c7373d5c2f0181c75488636fe276e6ab0d0ef0c142eab813990ed9  takashima-zakuro-ja.speaker.safetensors
