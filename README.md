@@ -25,9 +25,7 @@ uv run infer.py --hf-checkpoint Aratako/Irodori-TTS-v4.1-Small --ref-embed ./tak
 
 ## 许可
 
-发布者对其有权许可的音色嵌入成果采用 [CC BY-NC-SA 4.0](LICENSE)，要求署名、非商业性使用、相同方式共享。第三方权利按各自的条款处理。
-
-建议署名为「高岛柘榴 Irodori-TTS Speaker Embedding，IMUKI666，[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)」。
+IMUKI666 按 [MIT 许可证](LICENSE) 发布本仓库文档和音色嵌入。MIT 允许商用、修改和再分发，分发副本或实质性部分时请保留版权与许可声明。第三方权利按各自的条款处理。
 
 ## 校验
 
